@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home.css">
+    <script src="https://kit.fontawesome.com/5fbb22504c.js" crossorigin="anonymous"></script>
+    <title>HOME - CYBERTRICKS</title>
+</head>
+<body>
+    <canvas id="bg-particles"></canvas>
+    <!-- nav-bar -->
+    <header class="nav-bar">
+        <h1 class="logo"><a href="index.html" >CT</a></h1>
+        <nav>
+            <ul class="nav">
+                <il><a href="about.html" class="navlink">ABOUT</a></il>
+                <il><a href="defense.html" class="navlink">DEFENSE</a></il>
+                <il><a href="offense.html" class="navlink">OFFENSE</a></il>
+                <il><a href="TOOLS.html" class="navlink">TOOLS</a></il>
+                <il><a href="BLOG.HTML" class="navlink">BLOGS</a></il>
+            </ul>
+        </nav>
+        <a href="contant.html" class="contact"><i class="fa-regular fa-envelope" style="color: #bfbfbf;"></i></a> 
+    </header>
+    <!-- hero -->
+    <section class="hero">
+        <div class="hero-contant">
+            <h1 class="title">Always keep on touch with the newest </h1>
+            <h1 class="title-s">CYBERTRICKS</h1>
+            <h3 class="description">Fresh cyber tips, tutorials, and tool guides delivered for defenders and ethical hackers.</h3>
+            <a href="#serves" class="explor-btn">Explore Now</a>
+        </div>
+    </section>
+    <!-- about us-->
+     <section class="about">
+        <div class="about-contant">
+            <h1 class="about-title">ABOUT US</h1>
+            <p class="about-description">
+                Our goal is to make cybersecurity easier to understand, more accessible, and always up-to-date — without the confusing technical talk.
+            </p>
+            <div class="box-contaner">
+                <div class="about-box">
+                <img src="sheild.png" alt="">
+                <h1 class="about-box-title">DEFENCE</h1>
+                <p class="about-box-discription">Learn how to secure systems, protect data, and avoid common cyber threats.</p>
+            </div>
+            <div class="about-box">
+                <img src="sword.png" alt="">
+                <h1 class="about-box-title">OFFENCE</h1>
+                <p class="about-box-discription">Understand how ethical hacking works — safely, legally, and responsibly.</p>
+            </div>
+            <div class="about-box">
+                <img src="search.png" alt="">
+                <h1 class="about-box-title">TOOLS</h1>
+                <p class="about-box-discription">Short explanations of popular tools like Nmap, Wireshark, and Burp Suite.</p>
+            </div>
+            <div class="about-box">
+                <img src="blog.png" alt="">
+                <h1 class="about-box-title">BLOGS</h1>
+                <p class="about-box-discription">Learn how to secure systems, protect data, and avoid common cyber threats.</p>
+            </div>
+            </div>
+        </div>
+     </section>
+
+     <!-- OUR SERVES -->
+      <section class="serves" id="serves">
+        <div class="serves-contant">
+            <h1 class="serves-title">OUR SERVES</h1>
+            <div class="serves-box-contaner">
+                <div class="serves-box">
+                    <div class="serves-content">
+                        <span class="serves-tag">DEFENSE</span>
+                        <h3 class="serves-name">Defense Tricks</h3>
+                        <p class="serves-description">
+                            Practical techniques to protect systems, secure data, and prevent common cyber threats using modern defensive strategies.
+                        </p>
+                        <button class="btn-serves" onclick="goToDefense()">
+                            Learn More   
+                            <span class="arrow">↗</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="serves-box">
+                    <div class="serves-content">
+                        <span class="serves-tag">OFFENCE</span>
+                        <h3 class="serves-name">Attack
+Showcase</h3>
+                        <p class="serves-description">
+                            Understand how cyber attacks work through ethical and legal techniques used to discover and test system vulnerabilities.
+                        </p>
+                        <button class="btn-serves" onclick="goToOffense()">
+                            Learn More
+                            <span class="arrow">↗</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="serves-box">
+                    <div class="serves-content">
+                        <span class="serves-tag">TOOLS</span>
+                        <h3 class="serves-name">Hacker's Tools</h3>
+                        <p class="serves-description">
+                            Explore essential cybersecurity tools used for scanning, analysis, testing, and strengthening system security.
+                        </p>
+                        <button  class="btn-serves" onclick="goToTools()">
+                            Learn More
+                            <span class="arrow">↗</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="serves-box">
+                    <div class="serves-content">
+                        <span class="serves-tag">BLOGS</span>
+                        <h3 class="serves-name">Cyber News</h3>
+                        <p class="serves-description">
+                            Read short, clear articles covering cybersecurity tips, tools, trends, and real-world security insights.
+                        </p>
+                        <button class="btn-serves" onclick="goToBlogs()">
+                            Learn More
+                            <span class="arrow">↗</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+      </section>
+
+
+      <!-- WHO WE AE -->
+       <section class="who">
+        <div class="who-contaner">
+            <div class="contant">
+                <h1 class="who-title">Who We Are</h1>
+                <p class="who-small-d">
+                    A simple platform for learning cybersecurity the right way.
+                </p>
+                <p class="who-larg-p">
+                    CyberTricks exists to simplify the world of cyber defense and offense. We provide accurate, beginner-friendly guides that help you understand how attacks happen — and how to stop them — using modern, practical examples.
+                </p>
+            </div>
+            <div class="who-photo">
+                <div class="photo-placeholder">
+                    photo
+                </div>
+            </div>
+        </div>
+       </section>
+
+      <!-- contact -->
+       <section class="contact-section">
+            <div class="contact-contaner">
+                <h1 class="contact-title">CONTACT US</h1>
+                <p class="contact-p">Have a question or want to learn more about CyberTricks? Send us a message! We’re always happy to help and listen to your ideas so we can keep improving our content.</p>
+            </div>
+            <div class="contact-form">
+                <h3 class="name">Your Name</h3>
+                <input type="text" name="" id="">
+                <h3 class="name">Your E-mail</h3>
+                <input type="text" name="" id="">
+                <h3 class="name">Your Message</h3>
+                <input type="text" name="" id="" class="message">
+            </div>
+       </section> 
+
+
+       <footer>
+        <div class="footer">
+            <div class="foot-text">
+                <h1 class="foot-title">
+                CYBERTRICKS
+                </h1>
+                <p class="foot-p">
+                    CyberTricks is a modern platform that delivers simple, clear, and up-to-date cybersecurity tips. Learn defense techniques, offensive concepts, and practical tools — all explained in a beginner-friendly way.
+                </p>
+                <p class="copyright">©2025 Ammar Altanany. All Rights Reserved.</p>
+                <p class="craft">crafted with a lot of coffee</p>
+            </div>
+            <div class="foot-links">
+                <ul class="page-links">
+                    <il class="footlink">ABOUT </il>
+                    <il class="footlink">BLOGS </il>
+                    <il class="footlink">CONTACT </il>
+                </ul>
+                
+            </div>
+            <div class="social">
+                <ul class="social-links">
+                    <il class="footlink">GITHUB</il>
+                    <il class="footlink">LINKEDIN</il>
+                    <il class="footlink">EMAIL</il>
+            </ul>
+            </div>
+            
+            
+        </div>
+       </footer>
+       <script src="script.js"></script>
+</body>
+</html>
